@@ -9,7 +9,8 @@ Marketing site for the two woozenlab WooCommerce plugins:
 
 | Item | Value |
 | --- | --- |
-| Codeup repository | `git@codeup.aliyun.com:69cc7ff8fa2a62bc85953a11/woozenlab-site.git` |
+| GitHub repository | `git@github.com:blithe8787/woozenlab-site.git` |
+| Codeup mirror | `git@codeup.aliyun.com:69cc7ff8fa2a62bc85953a11/woozenlab-site.git` |
 | Production branch | `main` |
 | Cloudflare Pages project | `woozenlab` |
 | Pages URL | `https://woozenlab.pages.dev` |
@@ -29,24 +30,24 @@ Plain static HTML + CSS. No framework, no build step, no package install require
 - **Build output directory:** `/` (repository root)
 - **Framework preset:** None
 
-## Auto-deploy from Codeup
+## Auto-deploy from GitHub
 
-Cloudflare Pages natively connects only to **GitHub** and **GitLab**; it does **not**
-connect to Aliyun Codeup (云效 Codeup). To publish on every push to this Codeup repo,
-use a 云效 Flow pipeline that runs Wrangler:
+Pushing to `main` triggers the GitHub Actions workflow in
+`.github/workflows/deploy.yml`, which uses `cloudflare/wrangler-action` to publish
+this static folder to the `woozenlab` Pages project.
+
+Repository secrets required in GitHub:
+
+- `CF_API_TOKEN` — Cloudflare API token with **Account → Cloudflare Pages → Edit** permission
+- `CF_ACCOUNT_ID` — `2bc8058d80449268a1e74a9ce5d8b56a`
+
+The same folder can also be deployed locally with Wrangler:
 
 ```bash
-npm install -g wrangler
 wrangler pages deploy . --project-name=woozenlab --branch=main
 ```
 
-Required secret in the pipeline:
-
-- `CLOUDFLARE_API_TOKEN` — Cloudflare API token with **Account → Cloudflare Pages → Edit** permission
-- `CLOUDFLARE_ACCOUNT_ID` — `2bc8058d80449268a1e74a9ce5d8b56a`
-
-Alternatively, mirror the repository to GitHub/GitLab and connect that repository
-directly to Pages (Git-integrated auto-deploy with preview URLs).
+> Codeup (云效) cannot be connected directly to Pages; it is kept only as a mirror.
 
 ## Placeholders to finalize before launch
 
