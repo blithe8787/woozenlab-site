@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Easy Checkout Boost for WooCommerce — woozenlab</title>
+  <meta name="description" content="Add gift wrapping, tips, shipping protection and priority handling to the cart and checkout. Lift average order value without touching a theme file." />
+  <link rel="icon" href="assets/img/icon-ecb.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/icon-ecb.png" alt="woozenlab logo" />
+        woozenlab
+      </a>
+      <nav class="nav">
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="detail-head">
+      <div class="container">
+        <span class="eyebrow">Checkout Boost</span>
+        <h1>Four extras that make money at checkout</h1>
+        <p>
+          Easy Checkout Boost adds gift wrapping, tips, shipping protection and priority
+          handling to the cart and checkout — and nothing else. Every extra is stored as a
+          proper WooCommerce fee line, so it flows into order totals, invoices, refunds and
+          reports exactly like a native fee.
+        </p>
+        <div class="btn-row" style="justify-content:flex-start">
+          <a class="btn btn-primary" href="#features">Key features</a>
+          <a class="btn btn-ghost" href="#screenshots">Screenshots</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="cards">
+          <article class="card">
+            <h3>Gift wrapping</h3>
+            <p class="tagline">Flat fee with an optional free threshold.</p>
+          </article>
+          <article class="card">
+            <h3>Tips</h3>
+            <p class="tagline">As a percentage of the subtotal or as fixed amounts.</p>
+          </article>
+          <article class="card">
+            <h3>Shipping protection</h3>
+            <p class="tagline">Priced as a percentage of the subtotal, with a minimum and an optional cap.</p>
+          </article>
+          <article class="card">
+            <h3>Priority handling</h3>
+            <p class="tagline">Flat fee for next-business-day dispatch.</p>
+          </article>
+        </div>
+
+        <div class="notice">
+          <strong>Built for real shops:</strong> server-rendered block with no page builder
+          required and no theme override; classic cart and classic checkout supported; cart
+          updates are AJAX-based so totals refresh in place; HPOS compatible; all prices respect
+          your WooCommerce currency, decimals and tax settings. A breakdown is saved to order meta
+          so you can see which extra was bought on each order.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="container">
+        <h2 class="section-title">Screenshots</h2>
+        <div class="gallery">
+          <figure class="shot"><img src="assets/img/ecb-01-cart.png" alt="Extras block on the cart page" loading="lazy" /><figcaption>Extras block on the cart page</figcaption></figure>
+          <figure class="shot"><img src="assets/img/ecb-02-checkout.png" alt="Checkout extras with order summary" loading="lazy" /><figcaption>Gift wrapping, tips and add-on fees at checkout</figcaption></figure>
+          <figure class="shot"><img src="assets/img/ecb-03-settings-free.png" alt="Free-version settings" loading="lazy" /><figcaption>Free-version settings screen</figcaption></figure>
+          <figure class="shot"><img src="assets/img/ecb-04-settings-pro.png" alt="Pro settings" loading="lazy" /><figcaption>Pro settings: gift wrap amount and tip options</figcaption></figure>
+          <figure class="shot"><img src="assets/img/ecb-05-report.png" alt="Revenue report" loading="lazy" /><figcaption>Revenue report for collected extras</figcaption></figure>
+          <figure class="shot"><img src="assets/img/ecb-06-order.png" alt="Order detail fee lines" loading="lazy" /><figcaption>Order detail showing each extra as a fee line</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Do the fees appear on the order and in emails?</summary>
+            <p>Yes. Each extra is added with <code>WC_Cart::add_fee()</code>, so WooCommerce creates a fee line item that shows in the cart, checkout, order emails, admin order screen and invoices.</p>
+          </details>
+          <details>
+            <summary>Can I charge tax on the extras?</summary>
+            <p>Yes, with the Pro licence (taxable fees option). The free version adds fees as non-taxable.</p>
+          </details>
+          <details>
+            <summary>Does it work with the new block checkout?</summary>
+            <p>The block checkout ignores classic fee hooks for the option UI. The plugin detects the block checkout and does not render the block there; Store API support is on the roadmap. Classic checkout is fully supported.</p>
+          </details>
+          <details>
+            <summary>What happens if a customer abandons the cart?</summary>
+            <p>Selections live in the WooCommerce session, so they persist while the session is alive and are discarded with it.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+      <div class="copyright">© 2026 woozenlab. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zero Setup Best Seller Badge for WooCommerce — woozenlab</title>
+  <meta name="description" content="Automatically rank products by recent sales and show best-seller badges. Zero configuration, HPOS compatible, no extra front-end requests." />
+  <link rel="icon" href="assets/img/icon-zsb.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/icon-zsb.png" alt="woozenlab logo" />
+        woozenlab
+      </a>
+      <nav class="nav">
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="detail-head">
+      <div class="container">
+        <span class="eyebrow">Best Seller Badge</span>
+        <h1>Turn real order data into social proof</h1>
+        <p>
+          Zero Setup Best Seller Badge activates and shows badges on your best-selling
+          products — no setup wizard, no theme edits, no extra JavaScript on the storefront.
+          The first page load calculates a ranking from your existing orders.
+        </p>
+        <div class="btn-row" style="justify-content:flex-start">
+          <a class="btn btn-primary" href="#features">Key features</a>
+          <a class="btn btn-ghost" href="#screenshots">Screenshots</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="cards">
+          <article class="card">
+            <div class="card-head"><img src="assets/img/icon-zsb.png" alt="" /></div>
+            <h3>Truly zero configuration</h3>
+            <p class="tagline">Activate and browse. The first page load calculates a ranking from your existing orders.</p>
+          </article>
+          <article class="card">
+            <h3>HPOS compatible</h3>
+            <p class="tagline">Declared compatible with WooCommerce High-Performance Order Storage, so it keeps working after you migrate order tables.</p>
+          </article>
+          <article class="card">
+            <h3>No performance cost</h3>
+            <p class="tagline">Badges render server-side with a single small CSS file. No front-end JavaScript, no AJAX round-trip, no layout shift.</p>
+          </article>
+          <article class="card">
+            <h3>Category scope</h3>
+            <p class="tagline">A store with several niches gets a best-seller badge per category — small stores still get social proof on their hero products.</p>
+          </article>
+        </div>
+
+        <div class="notice">
+          <strong>How ranking works:</strong> the plugin sums units sold in every order with
+          statuses <em>processing</em>, <em>completed</em> and <em>on-hold</em> within the selected
+          window (7, 30, 90 days or all time). Products are sorted by units sold; ties fall back
+          to the most recent sale. Rankings are cached for 24 hours and recalculated automatically
+          when an order changes status. Sales are aggregated at the parent product level, so all
+          variations contribute to the same ranking.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="container">
+        <h2 class="section-title">Screenshots</h2>
+        <div class="gallery">
+          <figure class="shot"><img src="assets/img/zsb-01-storefront.png" alt="Badges on the shop listing" loading="lazy" /><figcaption>Best Seller badges on the product listing (#1, #2, #3)</figcaption></figure>
+          <figure class="shot"><img src="assets/img/zsb-02-detail.png" alt="Badge on a single product page" loading="lazy" /><figcaption>Badge on a single product detail page</figcaption></figure>
+          <figure class="shot"><img src="assets/img/zsb-03-category.png" alt="Category-scoped rankings" loading="lazy" /><figcaption>Category-scoped rankings on the storefront</figcaption></figure>
+          <figure class="shot"><img src="assets/img/zsb-04-styles.png" alt="Three built-in badge styles" loading="lazy" /><figcaption>Three built-in badge styles with live preview</figcaption></figure>
+          <figure class="shot"><img src="assets/img/zsb-05-settings.png" alt="Settings screen" loading="lazy" /><figcaption>Settings: scope, window and exclusion controls</figcaption></figure>
+          <figure class="shot"><img src="assets/img/zsb-06-ranking.png" alt="Ranking overview" loading="lazy" /><figcaption>Ranking overview of the current top ten products</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Do I need to configure anything?</summary>
+            <p>No. Default settings already produce a red corner ribbon on the top three products of each category.</p>
+          </details>
+          <details>
+            <summary>Does it work with variable products?</summary>
+            <p>Yes. Sales are aggregated at the parent product level, so all variations contribute to the same ranking.</p>
+          </details>
+          <details>
+            <summary>Will it slow down my shop?</summary>
+            <p>The badge is a single span rendered by PHP plus one small CSS file. Ranking data is cached in a transient and rebuilt once per day (or when an order status changes).</p>
+          </details>
+          <details>
+            <summary>Is the ranking real order data or fake numbers?</summary>
+            <p>Real. The plugin never invents sales counts; a product with no orders in the window never receives a badge.</p>
+          </details>
+          <details>
+            <summary>What happens when WooCommerce is deactivated?</summary>
+            <p>The plugin notices it, shows an admin warning and renders nothing on the front end.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+      <div class="copyright">© 2026 woozenlab. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
