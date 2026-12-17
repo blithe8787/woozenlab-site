@@ -127,6 +127,8 @@ img { max-width: 100%; display: block; }
 .card-head img { width: 48px; height: 48px; border-radius: 12px; }
 .card h3 { margin: 0; font-size: 21px; }
 .card .tagline { color: var(--muted); margin: 0 0 16px; }
+.card .price-line { font-size: 14px; color: var(--muted); margin: 0 0 16px; }
+.card .price-line strong { color: var(--text); }
 
 .feature-list { list-style: none; padding: 0; margin: 0 0 20px; }
 .feature-list li { padding-left: 26px; position: relative; margin-bottom: 10px; color: var(--text); }

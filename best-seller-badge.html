@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Zero Setup Best Seller Badge for WooCommerce — woozenlab</title>
-  <meta name="description" content="Automatically rank products by recent sales and show best-seller badges. Zero configuration, HPOS compatible, no extra front-end requests." />
+  <meta name="description" content="Automatically rank products by recent sales and show best-seller badges. Zero configuration, HPOS compatible, server-rendered and no AJAX requests." />
   <link rel="icon" href="assets/img/icon-zsb.png" type="image/png" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
@@ -31,7 +31,7 @@
         <h1>Turn real order data into social proof</h1>
         <p>
           Zero Setup Best Seller Badge activates and shows badges on your best-selling
-          products — no setup wizard, no theme edits, no extra JavaScript on the storefront.
+          products — no setup wizard, no theme edits, no AJAX requests on the storefront.
           The first page load calculates a ranking from your existing orders.
         </p>
         <div class="btn-row" style="justify-content:flex-start">
@@ -42,6 +42,17 @@
         <figure class="hero-visual" style="margin:28px 0 0">
           <img src="assets/img/zsb-hero.webp" alt="Best-seller badges and product ranking social proof" loading="lazy" />
         </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="notice">
+          <strong>Pricing (USD):</strong> Pro for 1 site is <strong>$49/year</strong> or a one-time
+          <strong>$149 lifetime</strong> licence; Pro for 5 sites is <strong>$129/year</strong>.
+          Every Pro plan includes a 14-day free trial and a 30-day money-back guarantee.
+          Checkout and licensing are handled securely by Freemius.
+        </div>
       </div>
     </section>
 
@@ -58,8 +69,8 @@
             <p class="tagline">Declared compatible with WooCommerce High-Performance Order Storage, so it keeps working after you migrate order tables.</p>
           </article>
           <article class="card">
-            <h3>No performance cost</h3>
-            <p class="tagline">Badges render server-side with a single small CSS file. No front-end JavaScript, no AJAX round-trip, no layout shift.</p>
+            <h3>Lightweight by design</h3>
+            <p class="tagline">Badges render server-side with a small CSS file and one tiny script that positions the single-product badge. No AJAX round-trip, no layout shift.</p>
           </article>
           <article class="card">
             <h3>Category scope</h3>
@@ -106,7 +117,7 @@
           </details>
           <details>
             <summary>Will it slow down my shop?</summary>
-            <p>The badge is a single span rendered by PHP plus one small CSS file. Ranking data is cached in a transient and rebuilt once per day (or when an order status changes).</p>
+            <p>The badge is a single span rendered by PHP, plus one small CSS file and a tiny script that positions the single-product badge. Ranking data is cached in a transient and rebuilt once per day (or when an order status changes).</p>
           </details>
           <details>
             <summary>Is the ranking real order data or fake numbers?</summary>
