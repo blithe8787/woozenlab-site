@@ -130,6 +130,16 @@ img { max-width: 100%; display: block; }
 .card .price-line { font-size: 14px; color: var(--muted); margin: 0 0 16px; }
 .card .price-line strong { color: var(--text); }
 
+/* Pricing */
+.price-card h3 { font-size: 18px; color: var(--muted); font-weight: 600; margin-bottom: 10px; }
+.price-big { font-size: 40px; font-weight: 700; letter-spacing: -0.03em; margin: 0 0 6px; }
+.price-big span { font-size: 16px; font-weight: 500; color: var(--muted); margin-left: 4px; }
+.microcopy { font-size: 13px; color: var(--muted); margin: 12px 0 0; max-width: 640px; }
+.hero .microcopy { margin: 16px auto 0; text-align: center; }
+.price-card .btn { margin-top: 0; align-self: center; padding: 10px 16px; font-size: 14px; }
+.price-card .btn-row { margin-top: auto; }
+.cards-3 { grid-template-columns: repeat(3, 1fr); }
+
 .feature-list { list-style: none; padding: 0; margin: 0 0 20px; }
 .feature-list li { padding-left: 26px; position: relative; margin-bottom: 10px; color: var(--text); }
 .feature-list li::before {
@@ -197,8 +207,24 @@ img { max-width: 100%; display: block; }
 .prose p, .prose li { color: var(--text); }
 .prose .muted { color: var(--muted); }
 
+@media (max-width: 720px) {
+  .site-header .container {
+    height: auto;
+    padding: 10px 16px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .brand { font-size: 16px; }
+  .nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 13px;
+  }
+}
+
 @media (max-width: 860px) {
-  .cards, .gallery { grid-template-columns: 1fr; }
+  .cards, .gallery, .cards-3 { grid-template-columns: 1fr; }
   .hero h1 { font-size: 30px; }
   .nav { gap: 14px; }
   .site-footer .container { flex-direction: column; text-align: center; }

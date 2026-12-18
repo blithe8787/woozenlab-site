@@ -4,9 +4,35 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Zero Setup Best Seller Badge for WooCommerce — woozenlab</title>
-  <meta name="description" content="Automatically rank products by recent sales and show best-seller badges. Zero configuration, HPOS compatible, server-rendered and no AJAX requests." />
+  <meta name="description" content="Automatically rank products by recent sales and show best-seller badges. Zero configuration, HPOS compatible, server-rendered and no AJAX requests. Pro from $49/year with a 14-day free trial." />
+  <link rel="canonical" href="https://www.woozenlab.com/best-seller-badge.html" />
   <link rel="icon" href="assets/img/icon-zsb.png" type="image/png" />
   <link rel="stylesheet" href="assets/css/style.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="woozenlab" />
+  <meta property="og:title" content="Zero Setup Best Seller Badge for WooCommerce" />
+  <meta property="og:description" content="Turn real order data into social proof. Zero configuration, HPOS compatible, server-rendered badges. Pro from $49/year, 14-day free trial." />
+  <meta property="og:url" content="https://www.woozenlab.com/best-seller-badge.html" />
+  <meta property="og:image" content="https://www.woozenlab.com/assets/img/og-best-seller-badge.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Zero Setup Best Seller Badge for WooCommerce" />
+  <meta name="twitter:description" content="Best-seller badges from real order data. Zero configuration, HPOS compatible, 14-day free trial." />
+  <meta name="twitter:image" content="https://www.woozenlab.com/assets/img/og-best-seller-badge.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Do I need to configure anything?", "acceptedAnswer": { "@type": "Answer", "text": "No. Default settings already produce a red corner ribbon on the top three products of each category." } },
+      { "@type": "Question", "name": "Does it work with variable products?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Sales are aggregated at the parent product level, so all variations contribute to the same ranking." } },
+      { "@type": "Question", "name": "Will it slow down my shop?", "acceptedAnswer": { "@type": "Answer", "text": "The badge is a single span rendered by PHP, plus one small CSS file and a tiny script that positions the single-product badge. Ranking data is cached in a transient and rebuilt once per day." } },
+      { "@type": "Question", "name": "Is the ranking real order data or fake numbers?", "acceptedAnswer": { "@type": "Answer", "text": "Real. The plugin never invents sales counts; a product with no orders in the window never receives a badge." } },
+      { "@type": "Question", "name": "Does it work with HPOS?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, the plugin is declared compatible with WooCommerce High-Performance Order Storage." } }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -18,8 +44,8 @@
       <nav class="nav">
         <a href="best-seller-badge.html">Best Seller Badge</a>
         <a href="checkout-boost.html">Checkout Boost</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="affiliates.html">Affiliates</a>
       </nav>
     </div>
   </header>
@@ -35,10 +61,11 @@
           The first page load calculates a ranking from your existing orders.
         </p>
         <div class="btn-row" style="justify-content:flex-start">
-          <a class="btn btn-primary" href="https://checkout.freemius.com/plugin/48437/" target="_blank" rel="noopener nofollow">Buy Best Seller Badge</a>
-          <a class="btn btn-ghost" href="#features">Key features</a>
+          <a class="btn btn-primary" href="https://checkout.freemius.com/plugin/48437/plan/85664/?trial=true" target="_blank" rel="noopener nofollow" data-cta="trial-zsb">Start 14-day free trial</a>
+          <a class="btn btn-ghost" href="https://checkout.freemius.com/plugin/48437/" target="_blank" rel="noopener nofollow" data-cta="buy-zsb">Buy now — $49/year</a>
           <a class="btn btn-ghost" href="#screenshots">Screenshots</a>
         </div>
+        <p class="microcopy">Trial needs no payment method · Pro from $49/year or $149 lifetime · 30-day money-back guarantee</p>
         <figure class="hero-visual" style="margin:28px 0 0">
           <img src="assets/img/zsb-hero.webp" alt="Best-seller badges and product ranking social proof" loading="lazy" />
         </figure>
@@ -137,10 +164,11 @@
       <div class="links">
         <a href="index.html">Home</a>
         <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Service</a>
       </div>
-      <div class="copyright">© 2026 woozenlab. All rights reserved.</div>
+      <div class="copyright">© 2026 woozenlab. All rights reserved. · <a href="mailto:service@woozenlab.com">service@woozenlab.com</a></div>
     </div>
   </footer>
 </body>
