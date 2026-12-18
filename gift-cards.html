@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gift Cards for WooCommerce — woozenlab</title>
+  <meta name="description" content="Issue gift cards in the dashboard, redeem them in the cart, and track the remaining balance." />
+  <link rel="canonical" href="https://www.woozenlab.com/gift-cards.html" />
+  <link rel="icon" href="assets/img/icon-zsb.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="woozenlab" />
+  <meta property="og:title" content="Sell gift cards without another plugin" />
+  <meta property="og:description" content="Issue gift cards in the dashboard, redeem them in the cart, and track the remaining balance." />
+  <meta property="og:url" content="https://www.woozenlab.com/gift-cards.html" />
+  <meta property="og:image" content="https://www.woozenlab.com/assets/img/gc-01.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sell gift cards without another plugin" />
+  <meta name="twitter:description" content="Issue gift cards in the dashboard, redeem them in the cart, and track the remaining balance." />
+  <meta name="twitter:image" content="https://www.woozenlab.com/assets/img/gc-01.webp" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Can a card be used twice?", "acceptedAnswer": { "@type": "Answer", "text": "A card keeps working until its balance reaches zero. Each order draws down the balance, and the status flips to used when it is empty." } },
+      { "@type": "Question", "name": "What happens with partial balances?", "acceptedAnswer": { "@type": "Answer", "text": "If the card covers less than the cart total, the remaining amount is charged normally and the rest stays on the card." } },
+      { "@type": "Question", "name": "Do expired cards stop working?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The expiry date is checked at redemption and the customer sees a clear message." } },
+      { "@type": "Question", "name": "Why a PIN as well as a code?", "acceptedAnswer": { "@type": "Answer", "text": "The PIN is a second factor, so a screenshot of a code alone is not enough to spend someone else's card." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/icon-zsb.png" alt="woozenlab logo" />
+        woozenlab
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#plugins">All plugins</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="detail-head">
+      <div class="container">
+        <span class="eyebrow">Gift Cards</span>
+        <h1>Sell gift cards without another plugin</h1>
+        <p>Issue gift cards from the dashboard with a code, a PIN, an amount and an expiry date, then let customers redeem the balance in the cart. Every redemption is tracked against the card until it hits zero.</p>
+        <div class="btn-row" style="justify-content:flex-start">
+          <a class="btn btn-primary" href="https://wordpress.org/plugins/zenlab-gift-cards/" target="_blank" rel="noopener">Free on WordPress.org</a>
+          <a class="btn btn-ghost" href="mailto:service@woozenlab.com?subject=Gift%20Cards%20launch%20list">Join the launch list</a>
+          <a class="btn btn-ghost" href="#screenshots">See screenshots</a>
+        </div>
+        <p class="microcopy">Free build on WordPress.org · Pro $79/year for 1 site or $149/year for 5 sites · 30-day money-back guarantee</p>
+        <figure class="hero-visual" style="margin:28px 0 0">
+          <img src="assets/img/gc-01.webp" alt="Issue gift cards in the dashboard, redeem them in the cart, and track the remaining balance." loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="notice">
+          <strong>Pricing (USD):</strong> the free build covers everything on this page and is distributed
+          through WordPress.org. Pro for 1 site is <strong>$79/year</strong> and Pro for 5 sites is
+          <strong>$149/year</strong>. Licensing and checkout are handled by Freemius, and every
+          plan comes with a 30-day money-back guarantee.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title">What it does</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Issue cards in bulk-ish</h3>
+            <p class="tagline">Create from one to twenty cards at once with an amount, an expiry, an optional recipient email and a note.</p>
+          </article>
+          <article class="card">
+            <h3>Redeem in the cart</h3>
+            <p class="tagline">Customers paste the code and PIN above the cart. The balance is applied as a negative fee, and the remaining amount is recalculated instantly.</p>
+          </article>
+          <article class="card">
+            <h3>Balance tracking</h3>
+            <p class="tagline">The card table keeps amount, balance, currency and status, so you can see which cards are live, spent or expired.</p>
+          </article>
+          <article class="card">
+            <h3>Balance lookup shortcode</h3>
+            <p class="tagline">A <code>[zenlab_gift_card_balance]</code> shortcode gives customers a place to check a balance without contacting you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <span class="eyebrow">Three steps</span>
+        <h2 class="section-title">From install to live</h2>
+        <ol class="dm-steps">
+          <li><strong>1. Install</strong>Plugins → Add New → Upload Plugin, choose the zip, click Install, then Activate.</li>
+          <li><strong>2. Issue a card</strong>WooCommerce → Gift Cards. Set the amount, quantity and expiry, then optionally email the card.</li>
+          <li><strong>3. Redeem it</strong>Paste the code and PIN above the cart and watch the total drop.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="container">
+        <h2 class="section-title">Screenshots</h2>
+        <div class="gallery">
+          <figure class="shot"><img src="assets/img/gc-01.webp" alt="Gift card applied in the cart" loading="lazy" /><figcaption>A gift card applied in the cart as a negative fee</figcaption></figure>
+          <figure class="shot"><img src="assets/img/gc-02.webp" alt="Gift card issue form and card list" loading="lazy" /><figcaption>The issue form, the card list and the settings screen</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Can a card be used twice?</summary>
+            <p>A card keeps working until its balance reaches zero. Each order draws down the balance, and the status flips to used when it is empty.</p>
+          </details>
+          <details>
+            <summary>What happens with partial balances?</summary>
+            <p>If the card covers less than the cart total, the remaining amount is charged normally and the rest stays on the card.</p>
+          </details>
+          <details>
+            <summary>Do expired cards stop working?</summary>
+            <p>Yes. The expiry date is checked at redemption and the customer sees a clear message.</p>
+          </details>
+          <details>
+            <summary>Why a PIN as well as a code?</summary>
+            <p>The PIN is a second factor, so a screenshot of a code alone is not enough to spend someone else's card.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice">
+          <strong>Built and supported by one person.</strong> Gift Cards is maintained by blithe,
+          the developer who answers your email — usually within one business day. No upsell pop-ups,
+          no bundled bloat, GPL-licensed code. Support: <a href="mailto:service@woozenlab.com">service@woozenlab.com</a>.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="index.html#plugins">All plugins</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+      <div class="copyright">© 2026 woozenlab. All rights reserved. · <a href="mailto:service@woozenlab.com">service@woozenlab.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>

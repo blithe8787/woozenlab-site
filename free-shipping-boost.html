@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Shipping Boost for WooCommerce — woozenlab</title>
+  <meta name="description" content="A free-shipping progress bar for the cart, mini cart and checkout, driven by one threshold you set." />
+  <link rel="canonical" href="https://www.woozenlab.com/free-shipping-boost.html" />
+  <link rel="icon" href="assets/img/icon-zsb.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="woozenlab" />
+  <meta property="og:title" content="Show shoppers how close they are to free shipping" />
+  <meta property="og:description" content="A free-shipping progress bar for the cart, mini cart and checkout, driven by one threshold you set." />
+  <meta property="og:url" content="https://www.woozenlab.com/free-shipping-boost.html" />
+  <meta property="og:image" content="https://www.woozenlab.com/assets/img/fsb-01.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Show shoppers how close they are to free shipping" />
+  <meta name="twitter:description" content="A free-shipping progress bar for the cart, mini cart and checkout, driven by one threshold you set." />
+  <meta name="twitter:image" content="https://www.woozenlab.com/assets/img/fsb-01.webp" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Does it change my shipping methods?", "acceptedAnswer": { "@type": "Answer", "text": "No. The plugin only renders a message; your shipping zones, methods and rates stay exactly as they are." } },
+      { "@type": "Question", "name": "What happens when the cart is already above the threshold?", "acceptedAnswer": { "@type": "Answer", "text": "The bar switches to the unlocked message and fills to 100%, so the shopper sees the reward they already earned." } },
+      { "@type": "Question", "name": "Does it work with the block cart and checkout?", "acceptedAnswer": { "@type": "Answer", "text": "The bar is added through the standard WooCommerce hooks, which the block cart and checkout still fire. If your theme replaces those templates entirely, use the shortcode." } },
+      { "@type": "Question", "name": "Is the plugin translatable?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every string is translatable and a .pot template ships in /languages." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/icon-zsb.png" alt="woozenlab logo" />
+        woozenlab
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#plugins">All plugins</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="detail-head">
+      <div class="container">
+        <span class="eyebrow">Free Shipping Boost</span>
+        <h1>Show shoppers how close they are to free shipping</h1>
+        <p>A progress bar in the cart, the mini cart and at checkout tells customers exactly how much more they need to spend to unlock free shipping. One threshold, three placements, no theme edits.</p>
+        <div class="btn-row" style="justify-content:flex-start">
+          <a class="btn btn-primary" href="https://wordpress.org/plugins/zenlab-free-shipping-boost/" target="_blank" rel="noopener">Free on WordPress.org</a>
+          <a class="btn btn-ghost" href="mailto:service@woozenlab.com?subject=Free%20Shipping%20Boost%20launch%20list">Join the launch list</a>
+          <a class="btn btn-ghost" href="#screenshots">See screenshots</a>
+        </div>
+        <p class="microcopy">Free build on WordPress.org · Pro $39/year for 1 site or $79/year for 5 sites · 30-day money-back guarantee</p>
+        <figure class="hero-visual" style="margin:28px 0 0">
+          <img src="assets/img/fsb-01.webp" alt="A free-shipping progress bar for the cart, mini cart and checkout, driven by one threshold you set." loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="notice">
+          <strong>Pricing (USD):</strong> the free build covers everything on this page and is distributed
+          through WordPress.org. Pro for 1 site is <strong>$39/year</strong> and Pro for 5 sites is
+          <strong>$79/year</strong>. Licensing and checkout are handled by Freemius, and every
+          plan comes with a 30-day money-back guarantee.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title">What it does</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>One threshold, three placements</h3>
+            <p class="tagline">The same progress bar renders above the cart, inside the mini cart and at the top of checkout, so the nudge follows the shopper through the funnel.</p>
+          </article>
+          <article class="card">
+            <h3>Set it in one screen</h3>
+            <p class="tagline">Choose the free-shipping threshold, the bar colour and the two messages (progress and unlocked) under WooCommerce → Free Shipping Boost.</p>
+          </article>
+          <article class="card">
+            <h3>Works with your shipping setup</h3>
+            <p class="tagline">The threshold is independent from your shipping zones, so you can advertise "free shipping over $75" even when free shipping is only enabled in some zones.</p>
+          </article>
+          <article class="card">
+            <h3>Shortcode for anywhere else</h3>
+            <p class="tagline">Drop <code>[zenlab_free_shipping_bar]</code> in a widget, block or page to reuse the bar outside the three default placements.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <span class="eyebrow">Three steps</span>
+        <h2 class="section-title">From install to live</h2>
+        <ol class="dm-steps">
+          <li><strong>1. Install</strong>Plugins → Add New → Upload Plugin, choose the zip, click Install, then Activate.</li>
+          <li><strong>2. Set the threshold</strong>WooCommerce → Free Shipping Boost. Enter the amount and adjust the two messages.</li>
+          <li><strong>3. Reload the cart</strong>The bar appears on the next page load in the cart, mini cart and checkout.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="container">
+        <h2 class="section-title">Screenshots</h2>
+        <div class="gallery">
+          <figure class="shot"><img src="assets/img/fsb-01.webp" alt="Free shipping progress bar above the cart" loading="lazy" /><figcaption>The progress bar above the cart, with the remaining amount spelled out</figcaption></figure>
+          <figure class="shot"><img src="assets/img/fsb-02.webp" alt="Free Shipping Boost settings screen" loading="lazy" /><figcaption>Settings: threshold, colour and both messages</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Does it change my shipping methods?</summary>
+            <p>No. The plugin only renders a message; your shipping zones, methods and rates stay exactly as they are.</p>
+          </details>
+          <details>
+            <summary>What happens when the cart is already above the threshold?</summary>
+            <p>The bar switches to the unlocked message and fills to 100%, so the shopper sees the reward they already earned.</p>
+          </details>
+          <details>
+            <summary>Does it work with the block cart and checkout?</summary>
+            <p>The bar is added through the standard WooCommerce hooks, which the block cart and checkout still fire. If your theme replaces those templates entirely, use the shortcode.</p>
+          </details>
+          <details>
+            <summary>Is the plugin translatable?</summary>
+            <p>Yes. Every string is translatable and a .pot template ships in <code>/languages</code>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice">
+          <strong>Built and supported by one person.</strong> Free Shipping Boost is maintained by blithe,
+          the developer who answers your email — usually within one business day. No upsell pop-ups,
+          no bundled bloat, GPL-licensed code. Support: <a href="mailto:service@woozenlab.com">service@woozenlab.com</a>.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="index.html#plugins">All plugins</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+      <div class="copyright">© 2026 woozenlab. All rights reserved. · <a href="mailto:service@woozenlab.com">service@woozenlab.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>

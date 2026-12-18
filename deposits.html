@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deposits &amp; Partial Payments for WooCommerce — woozenlab</title>
+  <meta name="description" content="Charge a deposit at checkout, track the balance on the order, and collect it later with one link." />
+  <link rel="canonical" href="https://www.woozenlab.com/deposits.html" />
+  <link rel="icon" href="assets/img/icon-zsb.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="woozenlab" />
+  <meta property="og:title" content="Take a deposit now, collect the balance later" />
+  <meta property="og:description" content="Charge a deposit at checkout, track the balance on the order, and collect it later with one link." />
+  <meta property="og:url" content="https://www.woozenlab.com/deposits.html" />
+  <meta property="og:image" content="https://www.woozenlab.com/assets/img/dp-01.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Take a deposit now, collect the balance later" />
+  <meta name="twitter:description" content="Charge a deposit at checkout, track the balance on the order, and collect it later with one link." />
+  <meta name="twitter:image" content="https://www.woozenlab.com/assets/img/dp-01.webp" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Does the customer pay twice in one checkout?", "acceptedAnswer": { "@type": "Answer", "text": "No. Checkout charges the deposit only. The balance is a separate payment the customer makes later through the link." } },
+      { "@type": "Question", "name": "Can different products have different deposits?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Set the store default, then override the amount per product under Product data → General → Deposit amount." } },
+      { "@type": "Question", "name": "What if the customer wants to pay in full?", "acceptedAnswer": { "@type": "Answer", "text": "The cart notice includes a link that switches the whole cart back to full payment, and the prices update immediately." } },
+      { "@type": "Question", "name": "How is this different from a pre-order plugin?", "acceptedAnswer": { "@type": "Answer", "text": "A deposit plugin splits the money; a pre-order plugin changes when the product ships. Many stores use both." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/icon-zsb.png" alt="woozenlab logo" />
+        woozenlab
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#plugins">All plugins</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="detail-head">
+      <div class="container">
+        <span class="eyebrow">Deposits &amp; Partial Payments</span>
+        <h1>Take a deposit now, collect the balance later</h1>
+        <p>Charge a percentage or a fixed amount at checkout and keep the rest as a balance due. The order records what was paid and what is left, and one link lets the customer pay the balance when you are ready to ship.</p>
+        <div class="btn-row" style="justify-content:flex-start">
+          <a class="btn btn-primary" href="https://wordpress.org/plugins/zenlab-deposits/" target="_blank" rel="noopener">Free on WordPress.org</a>
+          <a class="btn btn-ghost" href="mailto:service@woozenlab.com?subject=Deposits%20and%20Partial%20Payments%20launch%20list">Join the launch list</a>
+          <a class="btn btn-ghost" href="#screenshots">See screenshots</a>
+        </div>
+        <p class="microcopy">Free build on WordPress.org · Pro $99/year for 1 site or $199/year for 5 sites · 30-day money-back guarantee</p>
+        <figure class="hero-visual" style="margin:28px 0 0">
+          <img src="assets/img/dp-01.webp" alt="Charge a deposit at checkout, track the balance on the order, and collect it later with one link." loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="notice">
+          <strong>Pricing (USD):</strong> the free build covers everything on this page and is distributed
+          through WordPress.org. Pro for 1 site is <strong>$99/year</strong> and Pro for 5 sites is
+          <strong>$199/year</strong>. Licensing and checkout are handled by Freemius, and every
+          plan comes with a 30-day money-back guarantee.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title">What it does</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Percentage or fixed amount</h3>
+            <p class="tagline">Set a store-wide deposit as a percentage of the price or a fixed amount per item, then override it per product for the expensive pieces.</p>
+          </article>
+          <article class="card">
+            <h3>The cart always shows the deal</h3>
+            <p class="tagline">A short notice above the cart explains the split, and a link lets the shopper switch back to paying in full.</p>
+          </article>
+          <article class="card">
+            <h3>Balance tracked on the order</h3>
+            <p class="tagline">Deposit, total and balance are stored as order meta, shown on the order screen and included in both emails.</p>
+          </article>
+          <article class="card">
+            <h3>One-click balance payment</h3>
+            <p class="tagline">The order screen generates a payment link. Opening it creates a payable balance order with the same customer details, so the second payment runs through your normal gateway.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <span class="eyebrow">Three steps</span>
+        <h2 class="section-title">From install to live</h2>
+        <ol class="dm-steps">
+          <li><strong>1. Install</strong>Plugins → Add New → Upload Plugin, choose the zip, click Install, then Activate.</li>
+          <li><strong>2. Set the deposit</strong>WooCommerce → Deposits. Pick percentage or fixed, set the value and the cart message.</li>
+          <li><strong>3. Collect the balance</strong>Open the order, copy the balance link and send it when the order is ready.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="container">
+        <h2 class="section-title">Screenshots</h2>
+        <div class="gallery">
+          <figure class="shot"><img src="assets/img/dp-01.webp" alt="Cart showing the deposit price and pay-in-full link" loading="lazy" /><figcaption>The cart with the deposit price and the switch to paying in full</figcaption></figure>
+          <figure class="shot"><img src="assets/img/dp-02.webp" alt="Order screen with deposit paid and balance due" loading="lazy" /><figcaption>The order screen: deposit paid, balance due, payment link</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Does the customer pay twice in one checkout?</summary>
+            <p>No. Checkout charges the deposit only. The balance is a separate payment the customer makes later through the link.</p>
+          </details>
+          <details>
+            <summary>Can different products have different deposits?</summary>
+            <p>Yes. Set the store default, then override the amount per product under Product data → General → Deposit amount.</p>
+          </details>
+          <details>
+            <summary>What if the customer wants to pay in full?</summary>
+            <p>The cart notice includes a link that switches the whole cart back to full payment, and the prices update immediately.</p>
+          </details>
+          <details>
+            <summary>How is this different from a pre-order plugin?</summary>
+            <p>A deposit plugin splits the money; a pre-order plugin changes when the product ships. Many stores use both.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice">
+          <strong>Built and supported by one person.</strong> Deposits and Partial Payments is maintained by blithe,
+          the developer who answers your email — usually within one business day. No upsell pop-ups,
+          no bundled bloat, GPL-licensed code. Support: <a href="mailto:service@woozenlab.com">service@woozenlab.com</a>.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="index.html#plugins">All plugins</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+      <div class="copyright">© 2026 woozenlab. All rights reserved. · <a href="mailto:service@woozenlab.com">service@woozenlab.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delivery Date &amp; Time Slots for WooCommerce — woozenlab</title>
+  <meta name="description" content="A delivery date and time-slot picker at checkout, validated against your lead time and blocked dates." />
+  <link rel="canonical" href="https://www.woozenlab.com/delivery-slots.html" />
+  <link rel="icon" href="assets/img/icon-zsb.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="woozenlab" />
+  <meta property="og:title" content="Let customers pick the delivery date at checkout" />
+  <meta property="og:description" content="A delivery date and time-slot picker at checkout, validated against your lead time and blocked dates." />
+  <meta property="og:url" content="https://www.woozenlab.com/delivery-slots.html" />
+  <meta property="og:image" content="https://www.woozenlab.com/assets/img/ds-01.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Let customers pick the delivery date at checkout" />
+  <meta name="twitter:description" content="A delivery date and time-slot picker at checkout, validated against your lead time and blocked dates." />
+  <meta name="twitter:image" content="https://www.woozenlab.com/assets/img/ds-01.webp" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Is the field required?", "acceptedAnswer": { "@type": "Answer", "text": "You choose. When it is required, checkout refuses to continue without a valid date and shows a message explaining why." } },
+      { "@type": "Question", "name": "What happens if a customer picks a blocked date?", "acceptedAnswer": { "@type": "Answer", "text": "Validation rejects it with a message naming the rule, so the customer picks another date instead of you chasing them afterwards." } },
+      { "@type": "Question", "name": "Does it limit how many orders fit in a slot?", "acceptedAnswer": { "@type": "Answer", "text": "Not in the free build. Capacity limits per slot and per day are part of the Pro build." } },
+      { "@type": "Question", "name": "Is the delivery date visible to the customer?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, it is added to the order confirmation email and to the order screen in My Account." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/icon-zsb.png" alt="woozenlab logo" />
+        woozenlab
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#plugins">All plugins</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="detail-head">
+      <div class="container">
+        <span class="eyebrow">Delivery Slots</span>
+        <h1>Let customers pick the delivery date at checkout</h1>
+        <p>Add a date picker and optional time slots to checkout, with a lead time, a booking window, blocked weekdays and blackout dates. The choice is saved on the order and shown in the admin and in both emails.</p>
+        <div class="btn-row" style="justify-content:flex-start">
+          <a class="btn btn-primary" href="https://wordpress.org/plugins/zenlab-delivery-slots/" target="_blank" rel="noopener">Free on WordPress.org</a>
+          <a class="btn btn-ghost" href="mailto:service@woozenlab.com?subject=Delivery%20Slots%20launch%20list">Join the launch list</a>
+          <a class="btn btn-ghost" href="#screenshots">See screenshots</a>
+        </div>
+        <p class="microcopy">Free build on WordPress.org · Pro $49/year for 1 site or $99/year for 5 sites · 30-day money-back guarantee</p>
+        <figure class="hero-visual" style="margin:28px 0 0">
+          <img src="assets/img/ds-01.webp" alt="A delivery date and time-slot picker at checkout, validated against your lead time and blocked dates." loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="notice">
+          <strong>Pricing (USD):</strong> the free build covers everything on this page and is distributed
+          through WordPress.org. Pro for 1 site is <strong>$49/year</strong> and Pro for 5 sites is
+          <strong>$99/year</strong>. Licensing and checkout are handled by Freemius, and every
+          plan comes with a 30-day money-back guarantee.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title">What it does</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>A date picker that respects your rules</h3>
+            <p class="tagline">The earliest selectable date is today plus your lead time, and the calendar stops at the end of your booking window.</p>
+          </article>
+          <article class="card">
+            <h3>Time slots you define</h3>
+            <p class="tagline">List the slots you actually run — 09:00 - 13:00, 13:00 - 17:00 — and they appear as a radio group under the date.</p>
+          </article>
+          <article class="card">
+            <h3>Blocked weekdays and blackout dates</h3>
+            <p class="tagline">Skip Sundays, or block specific dates like public holidays, with one date per line.</p>
+          </article>
+          <article class="card">
+            <h3>Saved on the order, everywhere</h3>
+            <p class="tagline">The date and slot are stored as order meta and shown on the order screen, the confirmation email and the admin email.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <span class="eyebrow">Three steps</span>
+        <h2 class="section-title">From install to live</h2>
+        <ol class="dm-steps">
+          <li><strong>1. Install</strong>Plugins → Add New → Upload Plugin, choose the zip, click Install, then Activate.</li>
+          <li><strong>2. Set lead time and slots</strong>WooCommerce → Delivery Slots. Set the lead time, booking window, slots and blocked dates.</li>
+          <li><strong>3. Check out once</strong>The picker appears in the checkout block. Pick a date and watch it land on the order.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="container">
+        <h2 class="section-title">Screenshots</h2>
+        <div class="gallery">
+          <figure class="shot"><img src="assets/img/ds-01.webp" alt="Delivery date and time slot fields at checkout" loading="lazy" /><figcaption>The date picker and time slots at checkout</figcaption></figure>
+          <figure class="shot"><img src="assets/img/ds-02.webp" alt="Delivery Slots settings screen" loading="lazy" /><figcaption>Settings: lead time, booking window, slots and blackout dates</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Is the field required?</summary>
+            <p>You choose. When it is required, checkout refuses to continue without a valid date and shows a message explaining why.</p>
+          </details>
+          <details>
+            <summary>What happens if a customer picks a blocked date?</summary>
+            <p>Validation rejects it with a message naming the rule, so the customer picks another date instead of you chasing them afterwards.</p>
+          </details>
+          <details>
+            <summary>Does it limit how many orders fit in a slot?</summary>
+            <p>Not in the free build. Capacity limits per slot and per day are part of the Pro build.</p>
+          </details>
+          <details>
+            <summary>Is the delivery date visible to the customer?</summary>
+            <p>Yes, it is added to the order confirmation email and to the order screen in My Account.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice">
+          <strong>Built and supported by one person.</strong> Delivery Slots is maintained by blithe,
+          the developer who answers your email — usually within one business day. No upsell pop-ups,
+          no bundled bloat, GPL-licensed code. Support: <a href="mailto:service@woozenlab.com">service@woozenlab.com</a>.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="index.html#plugins">All plugins</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+      <div class="copyright">© 2026 woozenlab. All rights reserved. · <a href="mailto:service@woozenlab.com">service@woozenlab.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>

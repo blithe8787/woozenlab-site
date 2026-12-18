@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restock Alerts for WooCommerce — woozenlab</title>
+  <meta name="description" content="An email waiting list on out-of-stock products, with automatic notification when you restock." />
+  <link rel="canonical" href="https://www.woozenlab.com/restock-alerts.html" />
+  <link rel="icon" href="assets/img/icon-zsb.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="woozenlab" />
+  <meta property="og:title" content="Turn sold-out pages into a waiting list" />
+  <meta property="og:description" content="An email waiting list on out-of-stock products, with automatic notification when you restock." />
+  <meta property="og:url" content="https://www.woozenlab.com/restock-alerts.html" />
+  <meta property="og:image" content="https://www.woozenlab.com/assets/img/rsa-01.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Turn sold-out pages into a waiting list" />
+  <meta name="twitter:description" content="An email waiting list on out-of-stock products, with automatic notification when you restock." />
+  <meta name="twitter:image" content="https://www.woozenlab.com/assets/img/rsa-01.webp" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Does it email people twice?", "acceptedAnswer": { "@type": "Answer", "text": "No. Each row is stamped with a notified timestamp the first time the notification goes out, and only rows without a stamp are emailed." } },
+      { "@type": "Question", "name": "Can I see how many people are waiting?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, the dashboard list shows every subscriber per product, which is a useful signal for how much stock to reorder." } },
+      { "@type": "Question", "name": "Does it need a cron job?", "acceptedAnswer": { "@type": "Answer", "text": "No. The notification fires from the stock change itself, so it goes out during the same request that restocks the product." } },
+      { "@type": "Question", "name": "Is double opt-in supported?", "acceptedAnswer": { "@type": "Answer", "text": "Not in the free build. The Pro build adds double opt-in, per-variation lists and a CSV export." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/icon-zsb.png" alt="woozenlab logo" />
+        woozenlab
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#plugins">All plugins</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="detail-head">
+      <div class="container">
+        <span class="eyebrow">Restock Alerts</span>
+        <h1>Turn sold-out pages into a waiting list</h1>
+        <p>When a product is out of stock, shoppers can leave their email instead of bouncing. The moment you restock, the plugin emails everyone on the list with a link back to the product.</p>
+        <div class="btn-row" style="justify-content:flex-start">
+          <a class="btn btn-primary" href="https://wordpress.org/plugins/zenlab-restock-alerts/" target="_blank" rel="noopener">Free on WordPress.org</a>
+          <a class="btn btn-ghost" href="mailto:service@woozenlab.com?subject=Restock%20Alerts%20launch%20list">Join the launch list</a>
+          <a class="btn btn-ghost" href="#screenshots">See screenshots</a>
+        </div>
+        <p class="microcopy">Free build on WordPress.org · Pro $39/year for 1 site or $79/year for 5 sites · 30-day money-back guarantee</p>
+        <figure class="hero-visual" style="margin:28px 0 0">
+          <img src="assets/img/rsa-01.webp" alt="An email waiting list on out-of-stock products, with automatic notification when you restock." loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="notice">
+          <strong>Pricing (USD):</strong> the free build covers everything on this page and is distributed
+          through WordPress.org. Pro for 1 site is <strong>$39/year</strong> and Pro for 5 sites is
+          <strong>$79/year</strong>. Licensing and checkout are handled by Freemius, and every
+          plan comes with a 30-day money-back guarantee.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title">What it does</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>The form appears only when it matters</h3>
+            <p class="tagline">The subscribe box renders on out-of-stock products, right under the product summary, and disappears as soon as the product is back in stock.</p>
+          </article>
+          <article class="card">
+            <h3>Requests live in their own table</h3>
+            <p class="tagline">Every subscriber is stored with product ID, email, timestamp and a token, so you can see demand before you order more stock.</p>
+          </article>
+          <article class="card">
+            <h3>Automatic notification on restock</h3>
+            <p class="tagline">When stock changes from zero to available, the plugin emails the waiting list once and stamps each row as notified.</p>
+          </article>
+          <article class="card">
+            <h3>One-click unsubscribe</h3>
+            <p class="tagline">Each email carries a tokenised unsubscribe link, so the list stays clean without you managing it by hand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <span class="eyebrow">Three steps</span>
+        <h2 class="section-title">From install to live</h2>
+        <ol class="dm-steps">
+          <li><strong>1. Install</strong>Plugins → Add New → Upload Plugin, choose the zip, click Install, then Activate.</li>
+          <li><strong>2. Set the copy</strong>WooCommerce → Restock Alerts. Edit the form headline, button label and the email subject.</li>
+          <li><strong>3. Restock a product</strong>Update the stock quantity. The waiting list is emailed automatically.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="container">
+        <h2 class="section-title">Screenshots</h2>
+        <div class="gallery">
+          <figure class="shot"><img src="assets/img/rsa-01.webp" alt="Restock alert form on an out-of-stock product" loading="lazy" /><figcaption>The subscribe form on an out-of-stock product page</figcaption></figure>
+          <figure class="shot"><img src="assets/img/rsa-02.webp" alt="Restock alerts list and settings in the dashboard" loading="lazy" /><figcaption>The subscriber list and the settings screen</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Does it email people twice?</summary>
+            <p>No. Each row is stamped with a notified timestamp the first time the notification goes out, and only rows without a stamp are emailed.</p>
+          </details>
+          <details>
+            <summary>Can I see how many people are waiting?</summary>
+            <p>Yes, the dashboard list shows every subscriber per product, which is a useful signal for how much stock to reorder.</p>
+          </details>
+          <details>
+            <summary>Does it need a cron job?</summary>
+            <p>No. The notification fires from the stock change itself, so it goes out during the same request that restocks the product.</p>
+          </details>
+          <details>
+            <summary>Is double opt-in supported?</summary>
+            <p>Not in the free build. The Pro build adds double opt-in, per-variation lists and a CSV export.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice">
+          <strong>Built and supported by one person.</strong> Restock Alerts is maintained by blithe,
+          the developer who answers your email — usually within one business day. No upsell pop-ups,
+          no bundled bloat, GPL-licensed code. Support: <a href="mailto:service@woozenlab.com">service@woozenlab.com</a>.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="index.html#plugins">All plugins</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+      <div class="copyright">© 2026 woozenlab. All rights reserved. · <a href="mailto:service@woozenlab.com">service@woozenlab.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Checkout Fields for WooCommerce — woozenlab</title>
+  <meta name="description" content="Up to five custom checkout fields with country targeting, plus hiding of core fields you do not need." />
+  <link rel="canonical" href="https://www.woozenlab.com/checkout-fields.html" />
+  <link rel="icon" href="assets/img/icon-zsb.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="woozenlab" />
+  <meta property="og:title" content="Add the checkout fields your store actually needs" />
+  <meta property="og:description" content="Up to five custom checkout fields with country targeting, plus hiding of core fields you do not need." />
+  <meta property="og:url" content="https://www.woozenlab.com/checkout-fields.html" />
+  <meta property="og:image" content="https://www.woozenlab.com/assets/img/cf-01.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Add the checkout fields your store actually needs" />
+  <meta name="twitter:description" content="Up to five custom checkout fields with country targeting, plus hiding of core fields you do not need." />
+  <meta name="twitter:image" content="https://www.woozenlab.com/assets/img/cf-01.webp" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Do the fields survive a theme change?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. They are registered through the WooCommerce checkout hooks, not written into a theme template." } },
+      { "@type": "Question", "name": "Can I reorder them?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, each field has a sort number and the list is ordered by it." } },
+      { "@type": "Question", "name": "Are the values validated?", "acceptedAnswer": { "@type": "Answer", "text": "Required fields are enforced, and the date type uses a native date input. Free-text values are sanitised before they are saved." } },
+      { "@type": "Question", "name": "Can I show a field only for one country?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, enter the ISO codes, for example DE, FR, NL, and the field only renders for those billing countries." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/icon-zsb.png" alt="woozenlab logo" />
+        woozenlab
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#plugins">All plugins</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="detail-head">
+      <div class="container">
+        <span class="eyebrow">Checkout Fields</span>
+        <h1>Add the checkout fields your store actually needs</h1>
+        <p>VAT number, delivery window, gift message, ID number — add up to five custom fields to checkout without a snippet plugin. Show them only for the countries you choose, and hide the core fields you never use.</p>
+        <div class="btn-row" style="justify-content:flex-start">
+          <a class="btn btn-primary" href="https://wordpress.org/plugins/zenlab-checkout-fields/" target="_blank" rel="noopener">Free on WordPress.org</a>
+          <a class="btn btn-ghost" href="mailto:service@woozenlab.com?subject=Checkout%20Fields%20launch%20list">Join the launch list</a>
+          <a class="btn btn-ghost" href="#screenshots">See screenshots</a>
+        </div>
+        <p class="microcopy">Free build on WordPress.org · Pro $39/year for 1 site or $79/year for 5 sites · 30-day money-back guarantee</p>
+        <figure class="hero-visual" style="margin:28px 0 0">
+          <img src="assets/img/cf-01.webp" alt="Up to five custom checkout fields with country targeting, plus hiding of core fields you do not need." loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="notice">
+          <strong>Pricing (USD):</strong> the free build covers everything on this page and is distributed
+          through WordPress.org. Pro for 1 site is <strong>$39/year</strong> and Pro for 5 sites is
+          <strong>$79/year</strong>. Licensing and checkout are handled by Freemius, and every
+          plan comes with a 30-day money-back guarantee.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title">What it does</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Five field types</h3>
+            <p class="tagline">Text, textarea, select, checkbox and date, each with its own label, placeholder, options and required flag.</p>
+          </article>
+          <article class="card">
+            <h3>Country targeting</h3>
+            <p class="tagline">Restrict a field to a comma-separated list of ISO country codes, so a VAT field shows for EU buyers and stays out of the way for everyone else.</p>
+          </article>
+          <article class="card">
+            <h3>Hide core fields</h3>
+            <p class="tagline">Tick off company, address line 2, postcode, phone or order notes when your checkout does not need them.</p>
+          </article>
+          <article class="card">
+            <h3>Stored as order meta</h3>
+            <p class="tagline">Every answer is saved on the order, shown on the order screen and included in the order emails.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <span class="eyebrow">Three steps</span>
+        <h2 class="section-title">From install to live</h2>
+        <ol class="dm-steps">
+          <li><strong>1. Install</strong>Plugins → Add New → Upload Plugin, choose the zip, click Install, then Activate.</li>
+          <li><strong>2. Add a field</strong>WooCommerce → Checkout Fields. Give it a key, a label, a type and, if you want, a country list.</li>
+          <li><strong>3. Place a test order</strong>The field appears in the additional information section and lands on the order.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="container">
+        <h2 class="section-title">Screenshots</h2>
+        <div class="gallery">
+          <figure class="shot"><img src="assets/img/cf-01.webp" alt="Custom checkout fields in the additional information section" loading="lazy" /><figcaption>Two custom fields in the additional information section of checkout</figcaption></figure>
+          <figure class="shot"><img src="assets/img/cf-02.webp" alt="Checkout Fields settings with five rows" loading="lazy" /><figcaption>The field editor and the core-field visibility checkboxes</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Do the fields survive a theme change?</summary>
+            <p>Yes. They are registered through the WooCommerce checkout hooks, not written into a theme template.</p>
+          </details>
+          <details>
+            <summary>Can I reorder them?</summary>
+            <p>Yes, each field has a sort number and the list is ordered by it.</p>
+          </details>
+          <details>
+            <summary>Are the values validated?</summary>
+            <p>Required fields are enforced, and the date type uses a native date input. Free-text values are sanitised before they are saved.</p>
+          </details>
+          <details>
+            <summary>Can I show a field only for one country?</summary>
+            <p>Yes, enter the ISO codes, for example <code>DE, FR, NL</code>, and the field only renders for those billing countries.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice">
+          <strong>Built and supported by one person.</strong> Checkout Fields is maintained by blithe,
+          the developer who answers your email — usually within one business day. No upsell pop-ups,
+          no bundled bloat, GPL-licensed code. Support: <a href="mailto:service@woozenlab.com">service@woozenlab.com</a>.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="index.html#plugins">All plugins</a>
+        <a href="best-seller-badge.html">Best Seller Badge</a>
+        <a href="checkout-boost.html">Checkout Boost</a>
+        <a href="affiliates.html">Affiliates</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+      <div class="copyright">© 2026 woozenlab. All rights reserved. · <a href="mailto:service@woozenlab.com">service@woozenlab.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
