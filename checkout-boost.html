@@ -32,6 +32,47 @@
     ]
   }
   </script>
+  <style>
+    /* ===== walkthrough player ===== */
+    .dm { margin-top: 22px; }
+    .dm-stage {
+      position: relative;
+      background: #eef1f5;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      height: 420px;
+      transition: height .45s ease;
+    }
+    .dm-frame {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      opacity: 0;
+      transition: opacity .55s ease;
+    }
+    .dm-frame.is-on { opacity: 1; }
+    .dm-bar { display: flex; align-items: center; gap: 14px; margin-top: 14px; flex-wrap: wrap; }
+    .dm-cap { flex: 1 1 320px; margin: 0; font-size: 15px; color: var(--text); min-height: 44px; display: flex; align-items: center; }
+    .dm-dots { display: flex; gap: 8px; }
+    .dm-dot {
+      width: 10px; height: 10px; padding: 0; border: 0;
+      border-radius: 50%; background: #c8cfda; cursor: pointer;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .dm-dot.is-on { background: var(--accent); transform: scale(1.3); }
+    .dm-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; }
+    .dm-steps li { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; font-size: 14px; color: var(--muted); }
+    .dm-steps strong { display: block; color: var(--text); font-size: 15px; margin-bottom: 4px; }
+    @media (max-width: 720px) {
+      .dm-steps { grid-template-columns: 1fr; }
+      .dm-stage { aspect-ratio: 4 / 3; }
+    }
+    @media (prefers-reduced-motion: reduce) { .dm-frame { transition: none; } }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -63,7 +104,7 @@
         <div class="btn-row" style="justify-content:flex-start">
           <a class="btn btn-primary" href="https://checkout.freemius.com/plugin/48455/plan/85666/?trial=true" target="_blank" rel="noopener nofollow" data-cta="trial-ecb">Start 14-day free trial</a>
           <a class="btn btn-ghost" href="https://checkout.freemius.com/plugin/48455/" target="_blank" rel="noopener nofollow" data-cta="buy-ecb">Buy now — $69/year</a>
-          <a class="btn btn-ghost" href="#screenshots">Screenshots</a>
+          <a class="btn btn-ghost" href="#how-it-works">See how it works</a>
         </div>
         <p class="microcopy">Trial needs no payment method · Pro from $69/year or $199 lifetime · 30-day money-back guarantee</p>
         <p class="microcopy"><strong>Launch offer:</strong> code <strong>LAUNCH30</strong> takes 30% off your first year — $48.30 for this plugin. Need both plugins? <a href="https://checkout.freemius.com/plugin/49517/" target="_blank" rel="noopener nofollow" data-cta="buy-bundle-ecb">Get the bundle for $99/year</a> ($69.30 with the code).</p>
@@ -114,6 +155,40 @@
           Pro. A breakdown is saved to order meta so you can see which extra was bought on each
           order.
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <span class="eyebrow">2-minute setup</span>
+        <h2 class="section-title">From install to extra revenue</h2>
+        <p>
+          Upload the zip under <em>Plugins → Add New → Upload Plugin</em>, activate it, then open
+          <em>WooCommerce → Checkout Boost</em>. Gift wrapping and tips are ready to use immediately;
+          shipping protection and priority handling come with Pro.
+        </p>
+        <div class="dm" data-demo data-captions='["Step 1 · Turn on gift wrapping and tips, and set the free-wrapping threshold.","Step 2 · Pro adds shipping protection and priority handling to the same screen.","Step 3 · Customers tick extras at checkout and the order total updates instantly.","Step 4 · The 30-day report shows the extra revenue these options bring."]'>
+          <div class="dm-stage">
+            <img class="dm-frame" src="assets/img/ecb-03-settings-free.webp" alt="Checkout Boost settings with gift wrapping and tips" loading="lazy" />
+            <img class="dm-frame" src="assets/img/ecb-04-settings-pro.webp" alt="Pro options: shipping protection and priority handling" loading="lazy" />
+            <img class="dm-frame" src="assets/img/ecb-02-checkout.webp" alt="Checkout page with gift wrap and tip options and a live order total" loading="lazy" />
+            <img class="dm-frame" src="assets/img/ecb-05-report.webp" alt="Thirty-day report of extra revenue from checkout add-ons" loading="lazy" />
+          </div>
+          <div class="dm-bar">
+            <p class="dm-cap" aria-live="polite">Step 1 · Turn on gift wrapping and tips, and set the free-wrapping threshold.</p>
+            <div class="dm-dots" role="tablist" aria-label="Setup walkthrough">
+              <button class="dm-dot" type="button" aria-label="Step 1"></button>
+              <button class="dm-dot" type="button" aria-label="Step 2"></button>
+              <button class="dm-dot" type="button" aria-label="Step 3"></button>
+              <button class="dm-dot" type="button" aria-label="Step 4"></button>
+            </div>
+          </div>
+        </div>
+        <ol class="dm-steps">
+          <li><strong>1. Install</strong>Plugins → Add New → Upload Plugin, choose the zip, click Install, then Activate.</li>
+          <li><strong>2. Choose your extras</strong>Gift wrapping and tips work on the free version; Pro unlocks shipping protection and priority handling.</li>
+          <li><strong>3. Sell the add-ons</strong>Extras appear as native cart and checkout lines, and land on the order with the right amount.</li>
+        </ol>
       </div>
     </section>
 
@@ -168,5 +243,51 @@
       <div class="copyright">© 2026 woozenlab. All rights reserved. · <a href="mailto:service@woozenlab.com">service@woozenlab.com</a></div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var roots = document.querySelectorAll('[data-demo]');
+      for (var r = 0; r < roots.length; r++) (function (root) {
+        var frames = [].slice.call(root.querySelectorAll('.dm-frame'));
+        var dots = [].slice.call(root.querySelectorAll('.dm-dot'));
+        var cap = root.querySelector('.dm-cap');
+        var caps = [];
+        try { caps = JSON.parse(root.getAttribute('data-captions')) || []; } catch (e) { caps = []; }
+        var idx = 0, timer = null, paused = false;
+        function show(n) {
+          idx = (n + frames.length) % frames.length;
+          frames.forEach(function (f, k) { f.classList.toggle('is-on', k === idx); });
+          dots.forEach(function (d, k) {
+            d.classList.toggle('is-on', k === idx);
+            d.setAttribute('aria-selected', k === idx ? 'true' : 'false');
+          });
+          if (caps[idx] && cap) cap.textContent = caps[idx];
+          fit();
+        }
+        var stage = root.querySelector('.dm-stage');
+        function fit() {
+          var f = frames[idx];
+          if (!stage || !f || !f.naturalWidth) return;
+          var w = stage.clientWidth || 0;
+          if (!w) return;
+          var h = Math.round(w * f.naturalHeight / f.naturalWidth);
+          stage.style.height = Math.max(300, Math.min(h, 620)) + 'px';
+        }
+        function start() { stop(); timer = setInterval(function () { if (!paused) show(idx + 1); }, 3400); }
+        function stop() { if (timer) { clearInterval(timer); timer = null; } }
+        dots.forEach(function (d, k) {
+          d.addEventListener('click', function () { paused = false; show(k); start(); });
+        });
+        root.addEventListener('mouseenter', function () { paused = true; });
+        root.addEventListener('mouseleave', function () { paused = false; });
+        document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
+        frames.forEach(function (f) {
+          if (!f.complete) f.addEventListener('load', function () { if (f.classList.contains('is-on')) fit(); });
+        });
+        window.addEventListener('resize', fit);
+        show(0);
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) start();
+      })(roots[r]);
+    })();
+  </script>
 </body>
 </html>
