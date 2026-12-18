@@ -133,6 +133,7 @@ img { max-width: 100%; display: block; }
 /* Pricing */
 .price-card h3 { font-size: 18px; color: var(--muted); font-weight: 600; margin-bottom: 10px; }
 .price-big { font-size: 40px; font-weight: 700; letter-spacing: -0.03em; margin: 0 0 6px; }
+.price-line { font-size: 14px; color: var(--muted); margin: 2px 0 16px; }
 .price-big span { font-size: 16px; font-weight: 500; color: var(--muted); margin-left: 4px; }
 .microcopy { font-size: 13px; color: var(--muted); margin: 12px 0 0; max-width: 640px; }
 .hero .microcopy { margin: 16px auto 0; text-align: center; }
@@ -153,6 +154,8 @@ img { max-width: 100%; display: block; }
 
 /* Screenshot gallery */
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.gallery.gallery-wide { grid-template-columns: 1fr; }
+.gallery-wide .shot img { display: block; }
 .shot {
   background: #fff;
   border: 1px solid var(--border);

@@ -24,6 +24,64 @@ FOOTER_LINKS = """      <div class="links">
         <a href="terms.html">Terms of Service</a>
       </div>"""
 
+PRO_BULLETS = {
+    "fsb": ["Per-category and per-product thresholds", "Urgency bar with countdown and promo end date", "Free-shipping funnel report"],
+    "bps": ["Scheduled changes that revert themselves", "Change log with one-click rollback", "Cost-plus pricing and CSV import"],
+    "rsa": ["A wait list for every variation", "Double opt-in so the emails are real", "Demand panel with suggested reorder"],
+    "ds": ["Capacity limits per time slot", "Slot surcharge and same-day cut-off", "Driver manifest with CSV and .ics"],
+    "cf": ["Up to 50 fields instead of 5", "Show fields by cart total, role or shipping method", "File uploads and conditional fields"],
+    "gc": ["Scheduled delivery on a chosen date", "Redemption ledger and balance dashboard", "Expiry reminders"],
+    "dp": ["Deposit percentage per category", "Two to four instalments with balance orders", "Collected vs outstanding report"],
+    "rq": ["Tier pricing applied automatically", "One-click convert to a real order", "PDF quotes with your logo"],
+}
+
+PRICING_BLOCK = """
+    <section class="section" id="pricing">
+      <div class="container">
+        <span class="eyebrow">Pricing</span>
+        <h2 class="section-title">Free on WordPress.org, Pro when you outgrow it</h2>
+        <p class="section-sub">Try Pro free for 14 days. Keep it only if it earns you more. 30-day money-back guarantee, cancel any time.</p>
+        <div class="cards cards-3">
+          <article class="card price-card">
+            <h3>Free</h3>
+            <p class="price-big">$0</p>
+            <p class="price-line">WordPress.org download · unlimited sites</p>
+            <ul class="feature-list">
+{FREE_BULLETS}
+            </ul>
+            <div class="btn-row"><a class="btn btn-primary" href="https://wordpress.org/plugins/{WPORG}/" target="_blank" rel="noopener">Download free</a></div>
+          </article>
+
+          <article class="card price-card">
+            <h3>Pro · 1 site</h3>
+            <p class="price-big">{P1}<span>/year</span></p>
+            <p class="price-line">1 site · 14-day free trial · 30-day money-back</p>
+            <ul class="feature-list">
+{PRO_BULLETS}
+            </ul>
+            <div class="btn-row" style="gap:10px">
+              <a class="btn btn-primary" href="{TRIAL}" data-cta="trial-{SHORT}">Start free trial</a>
+              <a class="btn btn-ghost" href="{BUY}" data-cta="buy-{SHORT}">Buy now</a>
+            </div>
+          </article>
+
+          <article class="card price-card">
+            <h3>Pro · 5 sites</h3>
+            <p class="price-big">{P2}<span>/year</span></p>
+            <p class="price-line">5 sites · agencies and multi-store owners</p>
+            <ul class="feature-list">
+{PRO_BULLETS}
+              <li>Use on up to 5 of your own stores</li>
+            </ul>
+            <div class="btn-row"><a class="btn btn-primary" href="{BUY5}" data-cta="buy5-{SHORT}">Get the 5-site licence</a></div>
+          </article>
+        </div>
+        <p class="microcopy">Checkout runs on Freemius. Pro checkout for this plugin opens at launch &mdash; email
+          <a href="mailto:service@woozenlab.com">service@woozenlab.com</a> and we send a payment link, usually within one business day.</p>
+      </div>
+    </section>
+"""
+
 PAGES = [
     {
         "file": "free-shipping-boost.html",
@@ -48,8 +106,8 @@ PAGES = [
             ("3. Reload the cart", "The bar appears on the next page load in the cart, mini cart and checkout."),
         ],
         "shots": [
-            ("fsb-01", "Free shipping progress bar above the cart", "The progress bar above the cart, with the remaining amount spelled out"),
-            ("fsb-02", "Free Shipping Boost settings screen", "Settings: threshold, colour and both messages"),
+            ("fsb-pro-01", "Pro: urgency bar with live countdown on the cart page", "Cart with the free shipping bar, unlocked message and a live countdown"),
+            ("fsb-pro-02", "Pro: free-shipping funnel report", "Report with cart views, short carts and category thresholds"),
         ],
         "faqs": [
             ("Does it change my shipping methods?", "No. The plugin only renders a message; your shipping zones, methods and rates stay exactly as they are."),
@@ -81,8 +139,8 @@ PAGES = [
             ("3. Preview, then apply", "Choose an operation, run the preview, check the numbers, and confirm."),
         ],
         "shots": [
-            ("bps-01", "Bulk editor product list with selection", "The filtered product list with checkboxes and the operation panel"),
-            ("bps-02", "Bulk edit preview before applying", "The preview table showing old and new values before anything is saved"),
+            ("bps-pro-01", "Pro: schedules, cost markup and CSV import", "Tools screen with scheduled price changes, cost markup and CSV import"),
+            ("bps-pro-02", "Pro card in the free plugin", "Upgrade card in the free plugin listing Pro modules"),
         ],
         "faqs": [
             ("Can I undo a bulk change?", "The preview is the safety net: nothing is written until you confirm it. Once applied, changes are final, so export the CSV first if you want a record of the old values."),
@@ -114,8 +172,8 @@ PAGES = [
             ("3. Restock a product", "Update the stock quantity. The waiting list is emailed automatically."),
         ],
         "shots": [
-            ("rsa-01", "Restock alert form on an out-of-stock product", "The subscribe form on an out-of-stock product page"),
-            ("rsa-02", "Restock alerts list and settings in the dashboard", "The subscriber list and the settings screen"),
+            ("rsa-pro-01", "Pro: a wait list for every variation", "Wait list rows for out-of-stock variations"),
+            ("rsa-pro-02", "Pro: demand panel with reorder suggestions", "Demand panel counting confirmed waiters and suggesting reorder quantity"),
         ],
         "faqs": [
             ("Does it email people twice?", "No. Each row is stamped with a notified timestamp the first time the notification goes out, and only rows without a stamp are emailed."),
@@ -147,8 +205,8 @@ PAGES = [
             ("3. Check out once", "The picker appears in the checkout block. Pick a date and watch it land on the order."),
         ],
         "shots": [
-            ("ds-01", "Delivery date and time slot fields at checkout", "The date picker and time slots at checkout"),
-            ("ds-02", "Delivery Slots settings screen", "Settings: lead time, booking window, slots and blackout dates"),
+            ("ds-pro-01", "Pro: capacity and surcharge per slot", "Admin screen setting capacity, surcharge and cut-off for every time slot"),
+            ("ds-pro-02", "Pro: driver manifest with CSV and calendar export", "Driver manifest grouped by slot with CSV and ICS export"),
         ],
         "faqs": [
             ("Is the field required?", "You choose. When it is required, checkout refuses to continue without a valid date and shows a message explaining why."),
@@ -180,8 +238,8 @@ PAGES = [
             ("3. Place a test order", "The field appears in the additional information section and lands on the order."),
         ],
         "shots": [
-            ("cf-01", "Custom checkout fields in the additional information section", "Two custom fields in the additional information section of checkout"),
-            ("cf-02", "Checkout Fields settings with five rows", "The field editor and the core-field visibility checkboxes"),
+            ("cf-pro-01", "Pro: conditional and file-upload fields", "Checkout fields that appear only after another field is filled, plus a file upload"),
+            ("cf-pro-02", "Pro: per-field rules with CSV export", "Rules screen with per-field conditions and CSV export"),
         ],
         "faqs": [
             ("Do the fields survive a theme change?", "Yes. They are registered through the WooCommerce checkout hooks, not written into a theme template."),
@@ -213,8 +271,8 @@ PAGES = [
             ("3. Redeem it", "Paste the code and PIN above the cart and watch the total drop."),
         ],
         "shots": [
-            ("gc-01", "Gift card applied in the cart", "A gift card applied in the cart as a negative fee"),
-            ("gc-02", "Gift card issue form and card list", "The issue form, the card list and the settings screen"),
+            ("gc-pro-01", "Pro: gift card balance dashboard", "Dashboard with issued cards, balances and redemptions"),
+            ("gc-pro-02", "Pro: redemption ledger", "Ledger of every redemption with order reference"),
         ],
         "faqs": [
             ("Can a card be used twice?", "A card keeps working until its balance reaches zero. Each order draws down the balance, and the status flips to used when it is empty."),
@@ -246,8 +304,8 @@ PAGES = [
             ("3. Collect the balance", "Open the order, copy the balance link and send it when the order is ready."),
         ],
         "shots": [
-            ("dp-01", "Cart showing the deposit price and pay-in-full link", "The cart with the deposit price and the switch to paying in full"),
-            ("dp-02", "Order screen with deposit paid and balance due", "The order screen: deposit paid, balance due, payment link"),
+            ("dp-pro-01", "Pro: collected vs outstanding report", "Deposit report with collected, outstanding and recovery rate"),
+            ("dp-pro-02", "Pro: order with deposit paid and balance due", "Order screen showing the deposit paid, the balance and the payment link"),
         ],
         "faqs": [
             ("Does the customer pay twice in one checkout?", "No. Checkout charges the deposit only. The balance is a separate payment the customer makes later through the link."),
@@ -279,8 +337,8 @@ PAGES = [
             ("3. Work the inbox", "Requests arrive in WooCommerce → Quotes with an email notification to the address you set."),
         ],
         "shots": [
-            ("rq-01", "Quote request form on a product page", "\"Price on request\" and the request form replacing add to cart"),
-            ("rq-02", "Quote inbox with statuses", "The quote inbox with statuses and follow-up actions"),
+            ("rq-pro-01", "Pro: quote tools, statuses and follow-ups", "Tools screen with quote statuses, PDF export and follow-ups"),
+            ("rq-pro-02", "Pro: tier pricing applied to a quote", "Quote screen with quantity tiers and the unit price for each tier"),
         ],
         "faqs": [
             ("Do I need B2B plugins as well?", "No. Quote-only mode, the form and the inbox are all in this plugin. B2B suites add customer-group pricing, which is a different job."),
@@ -322,6 +380,25 @@ def build(page):
         "          <details>\n            <summary>%s</summary>\n            <p>%s</p>\n          </details>" % (q, a)
         for q, a in page["faqs"]
     )
+    free_bullets = "\n".join(
+        "              <li>%s</li>" % h for h, _ in page["features"][:3]
+    )
+    pro_bullets = "\n".join(
+        "              <li>%s</li>" % b for b in PRO_BULLETS[page["short"]]
+    )
+    subj = name_plain.replace(" ", "%20")
+    pricing_html = (
+        PRICING_BLOCK.replace("{FREE_BULLETS}", free_bullets)
+        .replace("{PRO_BULLETS}", pro_bullets)
+        .replace("{WPORG}", page["wporg"])
+        .replace("{SHORT}", page["short"])
+        .replace("{P1}", page["price"][0])
+        .replace("{P2}", page["price"][1])
+        .replace("{TRIAL}", f"mailto:service@woozenlab.com?subject={subj}%20Pro%20trial%20request")
+        .replace("{BUY}", f"mailto:service@woozenlab.com?subject={subj}%20Pro%201-site%20licence")
+        .replace("{BUY5}", f"mailto:service@woozenlab.com?subject={subj}%20Pro%205-site%20licence")
+    )
+
     mail = (
         "mailto:service@woozenlab.com?subject="
         + html.escape(name_plain + " launch list", quote=True).replace(" ", "%20")
@@ -396,6 +473,7 @@ def build(page):
         </div>
       </div>
     </section>
+{pricing_html}
 
     <section class="section" id="features">
       <div class="container">
@@ -419,7 +497,7 @@ def build(page):
     <section class="section" id="screenshots">
       <div class="container">
         <h2 class="section-title">Screenshots</h2>
-        <div class="gallery">
+        <div class="gallery gallery-wide">
 {shots}
         </div>
       </div>
