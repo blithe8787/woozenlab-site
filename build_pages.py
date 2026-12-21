@@ -30,9 +30,21 @@ PRO_BULLETS = {
     "rsa": ["A wait list for every variation", "Double opt-in so the emails are real", "Demand panel with suggested reorder"],
     "ds": ["Capacity limits per time slot", "Slot surcharge and same-day cut-off", "Driver manifest with CSV and .ics"],
     "cf": ["Up to 50 fields instead of 5", "Show fields by cart total, role or shipping method", "File uploads and conditional fields"],
-    "gc": ["Scheduled delivery on a chosen date", "Redemption ledger and balance dashboard", "Expiry reminders"],
+    "gc": ["Scheduled delivery on a chosen date", "Redemption ledger and balance dashboard", "Branded HTML card email", "Expiry reminders"],
     "dp": ["Deposit percentage per category", "Two to four instalments with balance orders", "Collected vs outstanding report"],
-    "rq": ["Tier pricing applied automatically", "One-click convert to a real order", "PDF quotes with your logo"],
+    "rq": ["Tier pricing applied automatically", "One-click convert to a real order", "Online accept link with a token", "PDF quotes with your logo"],
+}
+
+# short -> (Freemius product id, pro plan id) for direct checkout links.
+CHECKOUT = {
+    "fsb": (49584, 87613),
+    "bps": (49585, 87614),
+    "rsa": (49586, 87615),
+    "ds":  (49587, 87616),
+    "cf":  (49588, 87617),
+    "gc":  (49589, 87618),
+    "dp":  (49590, 87619),
+    "rq":  (49591, 87620),
 }
 
 PRICING_BLOCK = """
@@ -76,8 +88,9 @@ PRICING_BLOCK = """
             <div class="btn-row"><a class="btn btn-primary" href="{BUY5}" data-cta="buy5-{SHORT}">Get the 5-site licence</a></div>
           </article>
         </div>
-        <p class="microcopy">Checkout runs on Freemius. Pro checkout for this plugin opens at launch &mdash; email
-          <a href="mailto:service@woozenlab.com">service@woozenlab.com</a> and we send a payment link, usually within one business day.</p>
+        <p class="microcopy">Checkout runs on Freemius: the trial, the 1-site and 5-site licences are billed securely
+          through Freemius with a 30-day money-back guarantee. Questions? Email
+          <a href="mailto:service@woozenlab.com">service@woozenlab.com</a>.</p>
       </div>
     </section>
 """
@@ -264,6 +277,7 @@ PAGES = [
             ("Redeem in the cart", "Customers paste the code and PIN above the cart. The balance is applied as a negative fee, and the remaining amount is recalculated instantly."),
             ("Balance tracking", "The card table keeps amount, balance, currency and status, so you can see which cards are live, spent or expired."),
             ("Balance lookup shortcode", "A <code>[zenlab_gift_card_balance]</code> shortcode gives customers a place to check a balance without contacting you."),
+            ("Branded HTML card email", "Pro delivers the card as a branded HTML card with the amount, code, message, expiry and a redeem button, instead of a plain-text note."),
         ],
         "steps": [
             ("1. Install", "Plugins → Add New → Upload Plugin, choose the zip, click Install, then Activate."),
@@ -329,7 +343,8 @@ PAGES = [
             ("Quote-only products", "Mark individual products, or switch the whole store into quote mode, and the add-to-cart button is removed by WooCommerce itself rather than hidden with CSS."),
             ("Price on request", "The price is replaced with \"Price on request\", which is exactly what wholesale buyers expect to see."),
             ("A form that asks the right questions", "Name, work email, company, quantity and a free-text note, all editable in the settings."),
-            ("A quote inbox with statuses", "Requests are stored in their own list with new, quoted, won and lost statuses, plus delete, so you can work the pipeline instead of scrolling email."),
+            ("A quote inbox with statuses", "Requests are stored in their own list with new, quoted, accepted, won and lost statuses, plus delete, so you can work the pipeline instead of scrolling email."),
+            ("Accept the quote online", "Pro sends a secured link with a one-time token. The buyer opens it and accepts the quote in the browser, no email reply required, and the status flips to accepted."),
         ],
         "steps": [
             ("1. Install", "Plugins → Add New → Upload Plugin, choose the zip, click Install, then Activate."),
@@ -387,6 +402,7 @@ def build(page):
         "              <li>%s</li>" % b for b in PRO_BULLETS[page["short"]]
     )
     subj = name_plain.replace(" ", "%20")
+    pid, plan = CHECKOUT[page["short"]]
     pricing_html = (
         PRICING_BLOCK.replace("{FREE_BULLETS}", free_bullets)
         .replace("{PRO_BULLETS}", pro_bullets)
@@ -394,9 +410,9 @@ def build(page):
         .replace("{SHORT}", page["short"])
         .replace("{P1}", page["price"][0])
         .replace("{P2}", page["price"][1])
-        .replace("{TRIAL}", f"mailto:service@woozenlab.com?subject={subj}%20Pro%20trial%20request")
-        .replace("{BUY}", f"mailto:service@woozenlab.com?subject={subj}%20Pro%201-site%20licence")
-        .replace("{BUY5}", f"mailto:service@woozenlab.com?subject={subj}%20Pro%205-site%20licence")
+        .replace("{TRIAL}", f"https://checkout.freemius.com/plugin/{pid}/plan/{plan}/?trial=true")
+        .replace("{BUY}", f"https://checkout.freemius.com/plugin/{pid}/")
+        .replace("{BUY5}", f"https://checkout.freemius.com/plugin/{pid}/")
     )
 
     mail = (
