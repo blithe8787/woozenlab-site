@@ -1,0 +1,39 @@
+# woozenlab
+
+> WooCommerce plugins built and supported by one developer (blithe). Small, focused, GPL-licensed tools that lift conversion, checkout and store operations. Free builds are distributed through WordPress.org; paid Pro licences are sold and licensed through Freemius with a 30-day money-back guarantee.
+
+## What we sell
+
+- **Best Seller Badge** — automatic "best seller" badges on shop, category and product pages, ranked by sales.
+  https://www.woozenlab.com/best-seller-badge.html
+- **Checkout Boost** — checkout extras: order bumps, guaranteed delivery and priority processing to raise average order value.
+  https://www.woozenlab.com/checkout-boost.html
+- **Free Shipping Boost** — free-shipping progress bar in cart, mini cart and checkout from one threshold.
+  https://www.woozenlab.com/free-shipping-boost.html
+- **Bulk Price & Stock Editor** — batch-edit prices and stock across many products at once.
+  https://www.woozenlab.com/bulk-price-stock-editor.html
+- **Restock Alerts** — let shoppers ask for back-in-stock notifications and email them when stock returns.
+  https://www.woozenlab.com/restock-alerts.html
+- **Delivery Slots** — let customers pick a delivery date and time slot at checkout.
+  https://www.woozenlab.com/delivery-slots.html
+- **Checkout Fields** — add, edit and rearrange checkout fields without code.
+  https://www.woozenlab.com/checkout-fields.html
+- **Gift Cards** — sell digital gift cards with codes, balances and redemption.
+  https://www.woozenlab.com/gift-cards.html
+- **Deposits & Partial Payments** — accept deposits and split orders into scheduled installments.
+  https://www.woozenlab.com/deposits.html
+- **Request a Quote** — turn product pages into quote request forms for B2B and wholesale.
+  https://www.woozenlab.com/request-quote.html
+
+## Pricing and terms
+
+- Free build on WordPress.org, unlimited sites.
+- Pro: per-year licence, 1 site or 5 sites; 14-day free trial; 30-day money-back guarantee; cancel any time.
+- All licensing and checkout run on Freemius. Support: service@woozenlab.com (usually one business day).
+- Affiliate program: 30% of the first payment and 10% on renewals, tracked and paid through Freemius.
+  https://www.woozenlab.com/affiliates.html
+
+## Policies
+
+- Privacy: https://www.woozenlab.com/privacy.html
+- Terms: https://www.woozenlab.com/terms.html
