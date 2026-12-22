@@ -19,3 +19,6 @@ npm-debug.log*
 # Local screenshot/webp backups
 _webp-backup-*/
 _shot-backup-*/
+
+# Local name-change backups
+_name-backup-*/
