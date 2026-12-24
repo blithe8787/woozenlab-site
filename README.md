@@ -2,7 +2,7 @@
 
 Marketing site for the two woozenlab WooCommerce plugins:
 
-- **Zero Setup Best Seller Badge** (`best-seller-badge.html`)
+- **Zenlab Sales Ranking Badges** (`best-seller-badge.html`) · WP.org: `zenlab-sales-ranking-badges`
 - **Easy Checkout Boost** (`checkout-boost.html`)
 
 ## Project info
